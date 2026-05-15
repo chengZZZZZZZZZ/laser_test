@@ -1,0 +1,4 @@
+[2026-04-26 17:50:30.599] [warning] [OldGimbal] Failed to open primary port /dev/ttyUSB0: IO Exception (2): No such file or directory, file /home/ubuntu/laser_countermeasure_ws-main/src/serial/src/impl/unix.cc, line 151.
+[2026-04-26 17:50:30.599] [info] [OldGimbal] Trying backup port: /dev/ttyUSB1
+[2026-04-26 17:50:30.599] [error] [OldGimbal] Failed to open backup port /dev/ttyUSB1: IO Exception (2): No such file or directory, file /home/ubuntu/laser_countermeasure_ws-main/src/serial/src/impl/unix.cc, line 151.
+[2026-04-26 17:50:30.599] [error] [OldGimbal] All serial ports failed to open

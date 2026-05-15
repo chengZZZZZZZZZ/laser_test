@@ -1,0 +1,2 @@
+[2026-04-25 20:41:00.283] [info] [OldGimbal] Serial port opened: /dev/ttyUSB0
+[2026-04-25 20:41:00.284] [info] [OldGimbal] Initialized with frame size: 11 bytes, angle scale: 1000, active port: /dev/ttyUSB0

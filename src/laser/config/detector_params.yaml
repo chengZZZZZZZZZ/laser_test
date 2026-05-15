@@ -1,0 +1,76 @@
+# 装甲板检测参数配置
+
+# 目标颜色设置
+target_color: "blue"  # 可选: "red" 或 "blue"
+
+# 颜色过滤参数
+color_filter:
+  color_threshold: 40        # 颜色通道差异阈值
+  brightness_threshold: 50  # 亮度阈值
+
+# 灯条检测参数
+lightbar:
+  # 像素尺寸约束
+  min_length: 15.0      # 最小灯条长度（像素）
+  max_length: 200.0     # 最大灯条长度（像素）
+  min_width: 3.0        # 最小灯条宽度（像素）
+  max_width: 40.0       # 最大灯条宽度（像素）
+  
+  # 形状约束
+  min_ratio: 2.0        # 最小长宽比
+  max_ratio: 30.0       # 最大长宽比
+  max_angle: 50.0       # 最大倾斜角度（度，相对于竖直方向）
+
+# 装甲板匹配参数
+module:
+  # 尺寸约束
+  min_width: 3.0       # 最小装甲板宽度（灯条间距，像素）
+  max_width: 5000.0      # 最大装甲板宽度（像素）
+  
+  # 形状约束
+  min_ratio: 0.5        # 最小宽高比（宽度/高度）
+  max_ratio: 4.0        # 最大宽高比
+  
+  # 灯条匹配约束
+  max_angle_diff: 10.0  # 两灯条最大角度差（度）
+  max_length_ratio: 2.0 # 两灯条最大长度比
+  max_x_diff_ratio: 0.5 # X方向最大偏移比例（相对于灯条长度）
+
+# 实际物理尺寸（mm）
+real_size:
+  lightbar_length: 26.0   # 实际灯条长度（最小50mm）
+  module_width: 50.0      # 实际装甲板宽度（灯条间距，最小50mm）
+
+camera:
+  # 相机内参
+  fx: 7557.198320730211  
+  fy: 7579.612952869431   
+  cx: 690.00740491924967   
+  cy: 410.7110215576601
+
+filter_params:
+  enabled: true
+  process_noise: 0.001
+  measurement_noise: 0.01
+  initial_estimate_error: 1.0
+  max_lost_frames: 15     # 连续丢失15帧后重置滤波器
+  prediction_smoothing: 0.7
+
+serial:
+  port: "/dev/ttyUSB0"  # "/dev/ttyACM0"
+  port_1: "/dev/ttyUSB1" # "/dev/ttyACM1"
+  baudrate: 57600
+
+# 偏差补偿参数
+compensation:
+  enabled: false              # 是否启用补偿机制
+  min_angle: 0.15              # 最小触发角度（度）
+  max_angle: 0.75              # 最大触发角度（度）
+  consecutive_frames: 15      # 连续维持帧数
+  forced_angle: 1.0          # 满足条件时强制设置的角度（度）
+
+# 调试选项
+debug:
+  show_binary: true       # 显示二值化图像
+  show_lightbars: true    # 显示检测到的灯条
+  show_module: true        # 显示检测到的装甲板

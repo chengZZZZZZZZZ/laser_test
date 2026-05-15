@@ -1,0 +1,44 @@
+[2026-04-29 19:55:30.856] [info] [OldGimbal] Serial port opened: /dev/ttyUSB0
+[2026-04-29 19:55:30.856] [info] [OldGimbal] Initialized with frame size: 11 bytes, angle scale: 1000, active port: /dev/ttyUSB0
+[2026-04-29 19:55:31.336] [debug] [OldGimbal] Sent 10 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:31.563] [debug] [OldGimbal] Sent 20 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:31.757] [debug] [OldGimbal] Sent 30 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:31.949] [debug] [OldGimbal] Sent 40 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:32.144] [debug] [OldGimbal] Sent 50 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:32.336] [debug] [OldGimbal] Sent 60 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:32.532] [debug] [OldGimbal] Sent 70 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:32.727] [debug] [OldGimbal] Sent 80 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:32.921] [debug] [OldGimbal] Sent 90 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:33.113] [debug] [OldGimbal] Sent 100 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:33.309] [debug] [OldGimbal] Sent 110 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:33.501] [debug] [OldGimbal] Sent 120 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:33.698] [debug] [OldGimbal] Sent 130 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:33.885] [debug] [OldGimbal] Sent 140 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:34.080] [debug] [OldGimbal] Sent 150 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:34.295] [debug] [OldGimbal] Sent 160 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:34.506] [debug] [OldGimbal] Sent 170 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:34.836] [debug] [OldGimbal] Sent 180 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:35.028] [debug] [OldGimbal] Sent 190 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:35.223] [debug] [OldGimbal] Sent 200 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:35.415] [debug] [OldGimbal] Sent 210 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:35.608] [debug] [OldGimbal] Sent 220 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:35.803] [debug] [OldGimbal] Sent 230 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:35.995] [debug] [OldGimbal] Sent 240 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:36.194] [debug] [OldGimbal] Sent 250 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:36.382] [debug] [OldGimbal] Sent 260 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:36.575] [debug] [OldGimbal] Sent 270 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:36.789] [debug] [OldGimbal] Sent 280 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:36.985] [debug] [OldGimbal] Sent 290 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:37.177] [debug] [OldGimbal] Sent 300 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:37.369] [debug] [OldGimbal] Sent 310 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:37.565] [debug] [OldGimbal] Sent 320 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:37.756] [debug] [OldGimbal] Sent 330 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:37.948] [debug] [OldGimbal] Sent 340 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:38.165] [debug] [OldGimbal] Sent 350 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:38.358] [debug] [OldGimbal] Sent 360 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:38.573] [debug] [OldGimbal] Sent 370 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:38.804] [debug] [OldGimbal] Sent 380 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:38.997] [debug] [OldGimbal] Sent 390 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:39.191] [debug] [OldGimbal] Sent 400 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:39.382] [debug] [OldGimbal] Sent 410 frames - Latest: Yaw=0.000°, Pitch=0.000°
+[2026-04-29 19:55:39.575] [debug] [OldGimbal] 

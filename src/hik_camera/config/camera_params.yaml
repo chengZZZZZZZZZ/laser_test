@@ -1,0 +1,6 @@
+/hik_camera:
+  ros__parameters:
+    camera_name: narrow_stereo
+
+    exposure_time: 5000 #15000
+    gain: 1.0
